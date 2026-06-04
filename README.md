@@ -1,6 +1,6 @@
 <!--Header Name-->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Muskan+Singh+%F0%9F%91%8B;Full+Stack+Developer;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mahesh+Vyas+%F0%9F%91%8B;Full+Stack+Developer;" alt="Typing SVG" />
 </p>
 
 
@@ -10,17 +10,21 @@
 </div>
 <!--Start Intro-->
 <p align="left">
-I am a Full Stack Developer with hands-on experience building responsive and scalable web applications using
-React.js, Node.js, Express, MongoDB, and modern frontend practices like Redux Toolkit and RTK Query.
+🚀 Full Stack & Mobile App Developer skilled in React.js, Node.js, Express.js, MongoDB, React Native, JavaScript, Redux Toolkit, REST APIs, and Firebase. Experienced in developing modern web applications and mobile solutions with a focus on performance, scalability, and clean code. Always eager to learn, build innovative products, and solve real-world problems through technology.
 </p>
 
-- ✨ Passionate about clean UI and scalable frontend architecture  
-- 🌱 Currently improving my skills in advanced React patterns & backend integrations  
-- 💻 Experienced in real-time features using Socket.io  
-- 🚀 Focused on performance optimization and reusable component-driven development  
-- ❤️ Love building real-world products and personal projects  
+- 🚀 Full Stack & Mobile App Developer specializing in MERN Stack and React Native
+- ✨ Passionate about building clean UI, scalable applications, and great user experiences
+- 🌱 Currently improving my skills in Next.js, TypeScript, and System Design
+- 💻 Experienced in React.js, Node.js, Express.js, MongoDB, React Native, Redux Toolkit, Firebase, and REST APIs
+- 🔥 Skilled in authentication, payment integrations, admin dashboards, and real-time applications
+- 🚀 Focused on performance optimization, reusable component architecture, and clean code practices
+- 📱 Love developing both web and mobile applications that solve real-world problems
+- ❤️ Always learning new technologies and building personal projects
 
-- 🌐 Visit my **Portfolio**:
+- 🌐 Visit my **Portfolio**: [Portfolio](https://your-portfolio-link.com)
+- 📫 Reach me at: **your-email@gmail.com**
+- 💼 LinkedIn: **https://linkedin.com/in/your-profile**
 <!--End Intro-->
 
 <!--Profile Count Badge-->
@@ -42,16 +46,22 @@ React.js, Node.js, Express, MongoDB, and modern frontend practices like Redux To
 
 <h3 align="left">Current Learning</h3>
 <ul align="left">
-  <li>Advanced React.js & performance optimization</li>
-  <li>Backend scalability with Node.js & Express</li>
-  <li>Real-time systems using Socket.io</li>
+  <li>🚀 Advanced React.js, Next.js & frontend performance optimization</li>
+  <li>⚙️ Backend development with Node.js, Express.js & REST APIs</li>
+  <li>🗄️ Database design and management using MongoDB & MySQL</li>
+  <li>📱 Cross-platform mobile app development with React Native</li>
+  <li>🔐 Authentication, JWT, Firebase & role-based access control</li>
+  <li>🔄 State management using Redux Toolkit & RTK Query</li>
+  <li>🌐 Real-time applications using Socket.io</li>
+  <li>☁️ Deployment using Git, GitHub, VPS & cloud platforms</li>
 </ul>
 
 <h3 align="left">Highlighted Projects</h3>
 <ul align="left">
-  <li><a href="https://ai-chat-inter-face.vercel.app/">🤖 AI Chat Interface (React + Gemini API)</a></li>
-  <li><a href="https://animate-x-animation.vercel.app/">🎬 Animate-X (GSAP Animation Website)</a></li>
-  <li><a href="https://tms.deepmart.shop/">🎟 Ticket Management System</a></li>
+  <li><a href="https://github.com/USERNAME/ecommerce-app">🛒 E-Commerce App (MERN Stack)</a></li>
+  <li><a href="https://github.com/USERNAME/job-portal">💼 Job Portal (React + Node.js + MongoDB)</a></li>
+  <li><a href="https://github.com/USERNAME/chat-app">💬 Real-Time Chat App (Socket.io)</a></li>
+  <li><a href="https://github.com/USERNAME/react-native-app">📱 React Native Mobile App</a></li>
 </ul>
 
 <br /><br /><br /><br />
@@ -93,27 +103,24 @@ React.js, Node.js, Express, MongoDB, and modern frontend practices like Redux To
 
 
 <!--Contact Section-->
-<h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝</h2>
-<div align="center" gap="10px">
+<h2 align="center">🤝 Connect With Me 🤝</h2>
 
 <p align="center">
-  <a href="mailto:contact.muskansingh01@gmail.com">
+  <a href="mailto:maheshk00328@gmail.com">
     <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="45" />
   </a>
 
-  <a href="https://github.com/MuskanSingh21/">
+  <a href="https://github.com/Maheshkumar08">
     <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" width="45" />
   </a>
 
-  <a href="https://www.linkedin.com/in/muskan-singh21/">
+  <a href="https://www.linkedin.com/in/mahesh-kumar-vyas-286980319/">
     <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="45" />
   </a>
 </p>
-</div>
 
 <br/>
 
-<!--Footer-->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer"/>
 </p>
